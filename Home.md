@@ -3,7 +3,7 @@ Welcome to the CryolithMod wiki!
 Cryolith is a small content mod developed independently by me, the developer, it currently contains:
 
 - 2 Armour Sets
-- 4 Accessories
+- 3 Accessories
 - 3 Monsters
 - 1 ore
 - 1 ammo type
